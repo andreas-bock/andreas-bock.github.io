@@ -1191,6 +1191,47 @@ a.external::after {
 }
 @keyframes cursor { 50% { opacity: 0; } }
 
+/* 8bit.network: die Diskette wandert auf den Server */
+.grafik--netz { gap: 0.3rem; }
+.grafik--netz i:nth-child(1) {              /* Diskette mit Etikett und Mittelloch */
+  display: block;
+  width: 1.6rem; height: 1.6rem;
+  border: 1.5px solid currentColor;
+  background:
+    linear-gradient(var(--accent), var(--accent)) no-repeat 0.2rem 0 / calc(100% - 0.4rem) 0.35rem,
+    radial-gradient(circle, transparent 0.16rem, currentColor 0.17rem 0.25rem, transparent 0.26rem) no-repeat 50% 0.5rem / 0.6rem 0.6rem;
+}
+.grafik--netz i:nth-child(1)::after {       /* Schreib-Lese-Öffnung */
+  content: "";
+  position: absolute;
+  left: calc(50% - 1px); bottom: 0.1rem;
+  width: 2px; height: 0.3rem;
+  background: currentColor;
+}
+.grafik--netz i:nth-child(2) {              /* Pfeil */
+  display: block;
+  width: 0.65rem; height: 1.5px;
+  background: var(--accent);
+}
+.grafik--netz i:nth-child(2)::after {
+  content: "";
+  position: absolute;
+  right: 0; top: -3px;
+  width: 6px; height: 6px;
+  border-top: 1.5px solid var(--accent);
+  border-right: 1.5px solid var(--accent);
+  transform: rotate(45deg);
+}
+.grafik--netz i:nth-child(3) {              /* Server: drei Einschübe mit Lämpchen */
+  display: block;
+  width: 1.5rem; height: 1.8rem;
+  border: 1.5px solid currentColor;
+  background:
+    radial-gradient(circle, var(--accent) 1.3px, transparent 1.6px) 0.1rem 0 / 100% 0.6rem,
+    repeating-linear-gradient(180deg, transparent 0 calc(0.6rem - 1.5px), currentColor calc(0.6rem - 1.5px) 0.6rem);
+  background-position: -0.4rem 0, 0 0;
+}
+
 /* YouTube-Kanal: Videorahmen mit Abspielknopf und Fortschritt */
 .grafik--video {
   border: 1.5px solid currentColor;

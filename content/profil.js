@@ -229,6 +229,28 @@ window.PROFIL = {
       links: [{ text: "Ansehen", url: "https://info.attendorn.online/ki-leitlinien/index.html" }],
     },
     {
+      titel: "8bit.network: Online-Portal für den C64",
+      grafik: "netz", // Experiment: kleine CSS-Zeichnung neben dem Titel
+      status: "Hobbyprojekt",
+      text: [
+        "Hier geht ein echter C64 online. Über das WLAN-Modul WiC64 holt er sich seine " +
+          "Oberfläche vom Server. Damit lese ich Disketten ein, lege sie im Netz ab und " +
+          "schreibe sie später wieder auf echte Disketten zurück, ohne PC dazwischen. Dazu " +
+          "kommen Neuigkeiten, ein Chat und ein Portal im Browser. Das Startprogramm gibt es " +
+          "dort auch zum Abtippen, wie früher aus der Zeitschrift.",
+        "Das Projekt ist komplett per Agentic Coding entstanden. Das Programm auf dem C64 " +
+          "in 6502-Assembler, der Server in Python, das Portal, die Konten mit " +
+          "Zwei-Faktor-Anmeldung und die Auslieferung auf den Live-Server: Programmiert hat " +
+          "das alles Claude Code. Meine Rolle war die Orchestrierung. Ich habe entschieden, " +
+          "was gebaut wird und wie es aufgebaut ist, feste Regeln für die Arbeit vorgegeben " +
+          "und jede Version selbst gestartet und freigegeben.",
+        "Geprüft wird doppelt. Rund 140 automatische Tests laufen im Emulator, danach teste " +
+          "ich am echten Gerät. Seit Ende November 2026 ist die Registrierung offen.",
+      ],
+      tags: ["Agentic Coding", "Claude Code", "Commodore 64", "6502-Assembler", "Python", "WiC64"],
+      links: [{ text: "Infoseite mit Video", url: "https://8bit.network/info" }],
+    },
+    {
       titel: "ARNI64: Adventure-Engine für den C64",
       grafik: "prompt", // Experiment: kleine CSS-Zeichnung neben dem Titel
       status: "Hobbyprojekt",
